@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>우리반 유틸리티</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        button { padding: 10px 20px; font-size: 18px; cursor: pointer; }
+        #result { margin-top: 20px; font-size: 30px; font-weight: bold; color: blue; }
+    </style>
+</head>
+<body>
+    <h1>🎯 랜덤 자리 추첨기</h1>
+    <p>번호 범위를 입력하고 버튼을 눌러보세요.</p>
+    <button onclick="pickNumber()">추첨하기!</button>
+    <div id="result">?</div>
+
+    <script>
+        function pickNumber() {
+            // 1부터 30까지 랜덤 숫자 생성
+            const num = Math.floor(Math.random() * 30) + 1;
+            document.getElementById('result').innerText = num + "번 당첨!";
+        }
+    </script>
+</body>
+</html>
